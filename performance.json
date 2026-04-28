@@ -1,0 +1,48 @@
+{
+  "What is Machine Learning?": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Supervised Learning": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Unsupervised Learning": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Training, Validation, and Test Sets": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Loss Functions and Optimization": {
+    "attempts": [
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "difficulty": "medium"
+  },
+  "Evaluation Metrics": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Feature Engineering": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Decision Trees and Random Forests": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Neural Networks": {
+    "attempts": [],
+    "difficulty": "medium"
+  },
+  "Bias and Fairness in ML": {
+    "attempts": [],
+    "difficulty": "medium"
+  }
+}
